@@ -1,0 +1,5 @@
+{
+  "name": "yarn-cat",
+  "owner": { "name": "daan1shh" },
+  "plugins": [{ "name": "yarn-cat", "source": "./" }]
+}
