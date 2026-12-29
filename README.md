@@ -20,8 +20,6 @@ claude plugin install yarn-cat --marketplace daan1shh/yarn-cat
 
 In the desktop app, click + next to the prompt box, then Plugins, Add marketplace with `daan1shh/yarn-cat`, then Add plugin.
 
-While this repository is private, you need to be invited to it on GitHub, and your computer needs to be signed in to GitHub (`gh auth login`, then `gh auth setup-git`).
-
 ## Good to know
 
 - It uses no tokens. The animation is drawn on your own computer and nothing is sent to the model.
